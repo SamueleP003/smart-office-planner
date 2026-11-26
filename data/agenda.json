@@ -1,0 +1,933 @@
+[
+  {
+    "idCalendario": "CAL-001",
+    "idDipendenti": [
+      "EMP-001",
+      "EMP-002",
+      "EMP-003",
+      "EMP-004"
+    ],
+    "descrizione": "2026-11-30 09:30 - Review architettura comunicazioni tattiche e requisiti di sicurezza RF",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Ala Nord - Difesa",
+        "aula": "Sala Leonardo"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-002",
+    "idDipendenti": [
+      "EMP-005",
+      "EMP-006",
+      "EMP-007",
+      "EMP-008",
+      "EMP-009"
+    ],
+    "descrizione": "2026-12-01 14:30 - Allineamento rilascio firmware ERTMS e piano test in laboratorio",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Direzione Tecnica",
+        "aula": "Auditorium Thales"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-003",
+    "idDipendenti": [
+      "EMP-018",
+      "EMP-019",
+      "EMP-020",
+      "EMP-021",
+      "EMP-022"
+    ],
+    "descrizione": "2026-12-02 10:00 - Milestone PDR Modulo Orbitale Pressurizzato con team AIT",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Polo Spazio - Telecomunicazioni",
+        "aula": "Sala Cassini"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-004",
+    "idDipendenti": [
+      "EMP-023",
+      "EMP-024",
+      "EMP-025",
+      "EMP-026"
+    ],
+    "descrizione": "2026-12-03 11:00 - Retrospettiva completamento calibrazione GNSS e lesson learned",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Polo Spazio - Propulsione",
+        "aula": "Sala Fermi"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-005",
+    "idDipendenti": [
+      "EMP-035",
+      "EMP-036",
+      "EMP-037"
+    ],
+    "descrizione": "2026-12-04 15:00 - Demo prototipo AI per supporto decisionale gestione traffico aereo",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 3,
+        "zona": "Area DevSecOps",
+        "aula": "Sala Sovranità 3A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-006",
+    "idDipendenti": [
+      "EMP-038",
+      "EMP-039",
+      "EMP-040",
+      "EMP-041"
+    ],
+    "descrizione": "2026-12-07 10:30 - Pianificazione sprint migrazione DevSecOps e servizi biometrici",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Area Avionica",
+        "aula": "Sala Radar 1A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-007",
+    "idDipendenti": [
+      "EMP-010",
+      "EMP-027",
+      "EMP-042",
+      "EMP-011"
+    ],
+    "descrizione": "2026-12-09 14:00 - Comitato tecnico cross-sede: sicurezza end-to-end link satellitari",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Direzione Tecnica",
+        "aula": "Auditorium Thales"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-008",
+    "idDipendenti": [
+      "EMP-043",
+      "EMP-044",
+      "EMP-045"
+    ],
+    "descrizione": "2026-12-11 09:00 - Audit trimestrale qualità ISO 9100 e conformità sicurezza applicativa",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Area Digital Identity",
+        "aula": "Sala Cloud 2C"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-009",
+    "idDipendenti": [
+      "EMP-011",
+      "EMP-012",
+      "EMP-013",
+      "EMP-014"
+    ],
+    "descrizione": "2026-12-14 10:00 - Workshop crittografia post-quantum e hardening nodi critici",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Ala Est - Cybersecurity",
+        "aula": "Sala Crittografia 2A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-010",
+    "idDipendenti": [
+      "EMP-028",
+      "EMP-029",
+      "EMP-030"
+    ],
+    "descrizione": "2026-12-15 11:30 - Revisione simulazioni termiche FEM pannelli solari satellitari",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 3,
+        "zona": "Direzione Programmi Spaziali",
+        "aula": "Sala Orbita 3A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-011",
+    "idDipendenti": [
+      "EMP-046",
+      "EMP-047",
+      "EMP-048"
+    ],
+    "descrizione": "2026-12-16 14:00 - Tavolo certificazione software avionico DO-178C livello A",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Area Avionica",
+        "aula": "Sala Radar 1A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-012",
+    "idDipendenti": [
+      "EMP-015",
+      "EMP-016",
+      "EMP-017",
+      "EMP-001"
+    ],
+    "descrizione": "2026-12-17 09:30 - Coordinamento integrazione C4I e test compatibilità elettromagnetica",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Direzione Tecnica",
+        "aula": "Auditorium Thales"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-013",
+    "idDipendenti": [
+      "EMP-031",
+      "EMP-032",
+      "EMP-033",
+      "EMP-034",
+      "EMP-018"
+    ],
+    "descrizione": "2026-12-18 15:00 - Verifica readiness camera pulita per trasponditore banda Ka",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Polo Spazio - Telecomunicazioni",
+        "aula": "Sala Cassini"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-014",
+    "idDipendenti": [
+      "EMP-049",
+      "EMP-050",
+      "EMP-035",
+      "EMP-036"
+    ],
+    "descrizione": "2026-12-21 10:00 - Allineamento modello computer vision per sicurezza piste aeroportuali",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Area AI & ATM",
+        "aula": "Sala Turing 2B"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-015",
+    "idDipendenti": [
+      "EMP-002",
+      "EMP-003",
+      "EMP-004"
+    ],
+    "descrizione": "2026-12-22 11:00 - Check avanzamento progettazione FPGA e contromisure guerra elettronica",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 3,
+        "zona": "Ala Nord - Radar & RF",
+        "aula": "Sala Marconi"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-016",
+    "idDipendenti": [
+      "EMP-019",
+      "EMP-020",
+      "EMP-021",
+      "EMP-022"
+    ],
+    "descrizione": "2026-12-23 09:30 - Riunione stato lavori software di volo AOCS sonda interplanetaria",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Polo Spazio - Ingegneria",
+        "aula": "Sala Galileo"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-017",
+    "idDipendenti": [
+      "EMP-005",
+      "EMP-006",
+      "EMP-007"
+    ],
+    "descrizione": "2027-01-07 10:00 - Kick-off Q1 2027: obiettivi divisione Difesa e Trasporti Italia",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Direzione Tecnica",
+        "aula": "Auditorium Thales"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-018",
+    "idDipendenti": [
+      "EMP-023",
+      "EMP-024",
+      "EMP-025",
+      "EMP-026",
+      "EMP-027"
+    ],
+    "descrizione": "2027-01-08 14:30 - Kick-off Q1 2027: roadmap programmi spaziali e missioni lunari",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Polo Spazio - Telecomunicazioni",
+        "aula": "Sala Cassini"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-019",
+    "idDipendenti": [
+      "EMP-037",
+      "EMP-038",
+      "EMP-039",
+      "EMP-040",
+      "EMP-041"
+    ],
+    "descrizione": "2027-01-11 09:30 - Kick-off Q1 2027: piano rilasci ATM, Avionica e Identità Digitale",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Area AI & ATM",
+        "aula": "Sala Turing 2B"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-020",
+    "idDipendenti": [
+      "EMP-028",
+      "EMP-029",
+      "EMP-030"
+    ],
+    "descrizione": "2027-01-12 11:00 - Design review radar SAR e fusione dati multi-sensore",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 3,
+        "zona": "Direzione Programmi Spaziali",
+        "aula": "Sala Orbita 3A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-021",
+    "idDipendenti": [
+      "EMP-008",
+      "EMP-009",
+      "EMP-010",
+      "EMP-011",
+      "EMP-012"
+    ],
+    "descrizione": "2027-01-14 15:00 - Sessione penetration test e remediation infrastrutture critiche",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Ala Nord - Difesa",
+        "aula": "Sala Leonardo"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-022",
+    "idDipendenti": [
+      "EMP-042",
+      "EMP-043",
+      "EMP-044",
+      "EMP-045"
+    ],
+    "descrizione": "2027-01-15 10:30 - Demo suite automatizzata Hardware-in-the-Loop sorveglianza non-radar",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Area Qualità e Logistica",
+        "aula": "Sala Board B1"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-023",
+    "idDipendenti": [
+      "EMP-013",
+      "EMP-031",
+      "EMP-046",
+      "EMP-032"
+    ],
+    "descrizione": "2027-01-18 14:00 - Comitato cross-sede: integrazione GNSS nei sistemi ATM europei",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Polo Spazio - Telecomunicazioni",
+        "aula": "Sala Cassini"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-024",
+    "idDipendenti": [
+      "EMP-014",
+      "EMP-015",
+      "EMP-016",
+      "EMP-017",
+      "EMP-001"
+    ],
+    "descrizione": "2027-01-19 09:30 - Revisione architettura Zero Trust per dorsali in fibra ottica",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Ala Est - Cybersecurity",
+        "aula": "Sala Crittografia 2A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-025",
+    "idDipendenti": [
+      "EMP-032",
+      "EMP-033",
+      "EMP-034",
+      "EMP-018"
+    ],
+    "descrizione": "2027-01-21 11:00 - Analisi risultati test vibrazionali e termo-vuoto avionica di bordo",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 3,
+        "zona": "Direzione Programmi Spaziali",
+        "aula": "Sala Orbita 3A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-026",
+    "idDipendenti": [
+      "EMP-047",
+      "EMP-048",
+      "EMP-049",
+      "EMP-050",
+      "EMP-035"
+    ],
+    "descrizione": "2027-01-22 15:30 - Review sicurezza container Kubernetes e gestione segreti cloud sovrano",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Area Avionica",
+        "aula": "Sala Radar 1A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-027",
+    "idDipendenti": [
+      "EMP-002",
+      "EMP-003",
+      "EMP-004",
+      "EMP-005"
+    ],
+    "descrizione": "2027-01-25 10:00 - Allineamento manutenzione evolutiva diagnostica ferroviaria AV",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Direzione Tecnica",
+        "aula": "Auditorium Thales"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-028",
+    "idDipendenti": [
+      "EMP-019",
+      "EMP-020",
+      "EMP-021",
+      "EMP-022"
+    ],
+    "descrizione": "2027-01-26 14:00 - Workshop materiali compositi e protezione anti-micrometeoriti",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Polo Spazio - Telecomunicazioni",
+        "aula": "Sala Cassini"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-029",
+    "idDipendenti": [
+      "EMP-036",
+      "EMP-037",
+      "EMP-038",
+      "EMP-039",
+      "EMP-040"
+    ],
+    "descrizione": "2027-01-28 09:30 - Valutazione algoritmi biometrici anti-spoofing su dispositivi edge",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 2,
+        "zona": "Area AI & ATM",
+        "aula": "Sala Turing 2B"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-030",
+    "idDipendenti": [
+      "EMP-006",
+      "EMP-023",
+      "EMP-041",
+      "EMP-042"
+    ],
+    "descrizione": "2027-01-29 11:30 - Sync cross-sede: framework comune DevSecOps e qualità software",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 3,
+        "zona": "Area DevSecOps",
+        "aula": "Sala Sovranità 3A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-031",
+    "idDipendenti": [
+      "EMP-042",
+      "EMP-043",
+      "EMP-044",
+      "EMP-045",
+      "EMP-046"
+    ],
+    "descrizione": "2027-02-01 14:30 - Revisione piano supporto logistico integrato apparati avionici",
+    "presenzaRichiesta": true,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Area Avionica",
+        "aula": "Sala Radar 1A"
+      }
+    }
+  },
+  {
+    "idCalendario": "CAL-032",
+    "idDipendenti": [
+      "EMP-007",
+      "EMP-024",
+      "EMP-047",
+      "EMP-008"
+    ],
+    "descrizione": "2027-02-03 10:00 - Comitato cross-sede: dimostratore AI fusione radar costieri e SAR",
+    "presenzaRichiesta": false,
+    "luogoMeeting": {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "dettaglio": {
+        "piano": 1,
+        "zona": "Direzione Tecnica",
+        "aula": "Auditorium Thales"
+      }
+    }
+  }
+]

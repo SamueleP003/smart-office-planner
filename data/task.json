@@ -1,0 +1,637 @@
+[
+  {
+    "idTask": "TSK-001",
+    "description": "Definizione architettura crittografica per comunicazioni tattiche terrestri di nuova generazione",
+    "idDipendenti": [
+      "EMP-001",
+      "EMP-002",
+      "EMP-003"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2026-12-18",
+    "taskCorrelati": [
+      "TSK-002",
+      "TSK-004",
+      "TSK-036",
+      "TSK-007"
+    ]
+  },
+  {
+    "idTask": "TSK-002",
+    "description": "Penetration testing e hardening dei nodi di rete per infrastrutture critiche nazionali",
+    "idDipendenti": [
+      "EMP-004",
+      "EMP-005",
+      "EMP-006",
+      "EMP-007"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-01-15",
+    "taskCorrelati": [
+      "TSK-001",
+      "TSK-006",
+      "TSK-026"
+    ]
+  },
+  {
+    "idTask": "TSK-003",
+    "description": "Sviluppo e validazione firmware embedded per modulo di segnalamento ferroviario ERTMS",
+    "idDipendenti": [
+      "EMP-008",
+      "EMP-009",
+      "EMP-010"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-02-10",
+    "taskCorrelati": [
+      "TSK-010"
+    ]
+  },
+  {
+    "idTask": "TSK-004",
+    "description": "Aggiornamento algoritmi DSP per radar di sorveglianza costiera multi-banda",
+    "idDipendenti": [
+      "EMP-011",
+      "EMP-012",
+      "EMP-013"
+    ],
+    "priorità": "alta",
+    "stato": "in pausa",
+    "deadline": "2027-01-30",
+    "taskCorrelati": [
+      "TSK-001",
+      "TSK-011"
+    ]
+  },
+  {
+    "idTask": "TSK-005",
+    "description": "Progettazione scheda FPGA per demodulazione ad alta frequenza in ambiente ostile",
+    "idDipendenti": [
+      "EMP-014",
+      "EMP-015",
+      "EMP-016",
+      "EMP-017"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-01-22",
+    "taskCorrelati": [
+      "TSK-008"
+    ]
+  },
+  {
+    "idTask": "TSK-006",
+    "description": "Implementazione architettura Zero Trust per dorsali in fibra ottica della Difesa",
+    "idDipendenti": [
+      "EMP-001",
+      "EMP-002",
+      "EMP-003",
+      "EMP-004"
+    ],
+    "priorità": "alta",
+    "stato": "da iniziare",
+    "deadline": "2027-03-05",
+    "taskCorrelati": [
+      "TSK-002",
+      "TSK-009"
+    ]
+  },
+  {
+    "idTask": "TSK-007",
+    "description": "Integrazione sottosistema C4I su piattaforma navale di pattugliamento",
+    "idDipendenti": [
+      "EMP-005",
+      "EMP-006"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-02-18",
+    "taskCorrelati": [
+      "TSK-001"
+    ]
+  },
+  {
+    "idTask": "TSK-008",
+    "description": "Test di compatibilità elettromagnetica su apparati radio tattici SDR",
+    "idDipendenti": [
+      "EMP-007",
+      "EMP-008",
+      "EMP-009",
+      "EMP-010"
+    ],
+    "priorità": "intermedia",
+    "stato": "completato",
+    "deadline": "2026-11-18",
+    "taskCorrelati": [
+      "TSK-005"
+    ]
+  },
+  {
+    "idTask": "TSK-009",
+    "description": "Analisi vulnerabilità e aggiornamento chiavi post-quantum su gateway militari",
+    "idDipendenti": [
+      "EMP-011",
+      "EMP-012",
+      "EMP-013"
+    ],
+    "priorità": "alta",
+    "stato": "da iniziare",
+    "deadline": "2027-04-01",
+    "taskCorrelati": [
+      "TSK-006"
+    ]
+  },
+  {
+    "idTask": "TSK-010",
+    "description": "Manutenzione evolutiva software di diagnostica per impianti ferroviari ad alta velocità",
+    "idDipendenti": [
+      "EMP-014",
+      "EMP-015",
+      "EMP-016",
+      "EMP-017"
+    ],
+    "priorità": "bassa",
+    "stato": "in corso",
+    "deadline": "2027-03-20",
+    "taskCorrelati": [
+      "TSK-003"
+    ]
+  },
+  {
+    "idTask": "TSK-011",
+    "description": "Simulazione scenari di guerra elettronica e contromisure RF attive",
+    "idDipendenti": [
+      "EMP-001",
+      "EMP-002",
+      "EMP-003"
+    ],
+    "priorità": "intermedia",
+    "stato": "in pausa",
+    "deadline": "2027-02-25",
+    "taskCorrelati": [
+      "TSK-004"
+    ]
+  },
+  {
+    "idTask": "TSK-012",
+    "description": "Documentazione tecnica e manuale operativo per sistema di sicurezza perimetrale",
+    "idDipendenti": [
+      "EMP-004",
+      "EMP-005",
+      "EMP-006",
+      "EMP-007"
+    ],
+    "priorità": "bassa",
+    "stato": "completato",
+    "deadline": "2026-11-12",
+    "taskCorrelati": []
+  },
+  {
+    "idTask": "TSK-013",
+    "description": "Revisione preliminare di progetto (PDR) del modulo abitativo pressurizzato per stazione orbitale",
+    "idDipendenti": [
+      "EMP-018",
+      "EMP-019",
+      "EMP-020"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2026-12-22",
+    "taskCorrelati": [
+      "TSK-014",
+      "TSK-018",
+      "TSK-024"
+    ]
+  },
+  {
+    "idTask": "TSK-014",
+    "description": "Simulazione termica e strutturale FEM del pannello solare per satellite di osservazione terrestre",
+    "idDipendenti": [
+      "EMP-021",
+      "EMP-022"
+    ],
+    "priorità": "intermedia",
+    "stato": "da iniziare",
+    "deadline": "2027-02-28",
+    "taskCorrelati": [
+      "TSK-013",
+      "TSK-021"
+    ]
+  },
+  {
+    "idTask": "TSK-015",
+    "description": "Calibrazione payload di navigazione satellitare GNSS e test di integrità del segnale",
+    "idDipendenti": [
+      "EMP-023",
+      "EMP-024",
+      "EMP-025",
+      "EMP-026"
+    ],
+    "priorità": "intermedia",
+    "stato": "completato",
+    "deadline": "2026-11-20",
+    "taskCorrelati": [
+      "TSK-036",
+      "TSK-038"
+    ]
+  },
+  {
+    "idTask": "TSK-016",
+    "description": "Integrazione in camera pulita (AIT) del trasponditore in banda Ka per satellite TLC",
+    "idDipendenti": [
+      "EMP-027",
+      "EMP-028"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-01-19",
+    "taskCorrelati": [
+      "TSK-017"
+    ]
+  },
+  {
+    "idTask": "TSK-017",
+    "description": "Sviluppo software di volo per controllo d'assetto AOCS di sonda interplanetaria",
+    "idDipendenti": [
+      "EMP-029",
+      "EMP-030"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-02-14",
+    "taskCorrelati": [
+      "TSK-016",
+      "TSK-022"
+    ]
+  },
+  {
+    "idTask": "TSK-018",
+    "description": "Qualifica materiali compositi ultraleggeri per schermo anti-micrometeoriti",
+    "idDipendenti": [
+      "EMP-031",
+      "EMP-032",
+      "EMP-033",
+      "EMP-034"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-03-10",
+    "taskCorrelati": [
+      "TSK-013"
+    ]
+  },
+  {
+    "idTask": "TSK-019",
+    "description": "Validazione radar ad apertura sintetica (SAR) per monitoraggio ambientale",
+    "idDipendenti": [
+      "EMP-018",
+      "EMP-019",
+      "EMP-020"
+    ],
+    "priorità": "alta",
+    "stato": "da iniziare",
+    "deadline": "2027-03-28",
+    "taskCorrelati": [
+      "TSK-040"
+    ]
+  },
+  {
+    "idTask": "TSK-020",
+    "description": "Ottimizzazione consumi propulsione elettrica ionica in orbita geostazionaria",
+    "idDipendenti": [
+      "EMP-021",
+      "EMP-022",
+      "EMP-023",
+      "EMP-024"
+    ],
+    "priorità": "intermedia",
+    "stato": "in pausa",
+    "deadline": "2027-04-12",
+    "taskCorrelati": [
+      "TSK-023"
+    ]
+  },
+  {
+    "idTask": "TSK-021",
+    "description": "Test vibrazionali e termo-vuoto del comparto avionico di bordo",
+    "idDipendenti": [
+      "EMP-025",
+      "EMP-026",
+      "EMP-027"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2026-12-29",
+    "taskCorrelati": [
+      "TSK-014"
+    ]
+  },
+  {
+    "idTask": "TSK-022",
+    "description": "Aggiornamento simulatore MATLAB/Simulink per manovre di rendezvous orbitale",
+    "idDipendenti": [
+      "EMP-028",
+      "EMP-029"
+    ],
+    "priorità": "bassa",
+    "stato": "completato",
+    "deadline": "2026-11-15",
+    "taskCorrelati": [
+      "TSK-017"
+    ]
+  },
+  {
+    "idTask": "TSK-023",
+    "description": "Analisi affidabilità e ridondanza bus di alimentazione per costellazione LEO",
+    "idDipendenti": [
+      "EMP-030",
+      "EMP-031",
+      "EMP-032"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-02-06",
+    "taskCorrelati": [
+      "TSK-020"
+    ]
+  },
+  {
+    "idTask": "TSK-024",
+    "description": "Piano di logistica e supporto operazioni missione lunare con team ALTEC",
+    "idDipendenti": [
+      "EMP-033",
+      "EMP-034",
+      "EMP-018",
+      "EMP-019"
+    ],
+    "priorità": "bassa",
+    "stato": "da iniziare",
+    "deadline": "2027-04-20",
+    "taskCorrelati": [
+      "TSK-013"
+    ]
+  },
+  {
+    "idTask": "TSK-025",
+    "description": "Integrazione modulo di supporto decisionale AI per la gestione del traffico aereo (ATM)",
+    "idDipendenti": [
+      "EMP-035",
+      "EMP-036",
+      "EMP-037"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-01-25",
+    "taskCorrelati": [
+      "TSK-028",
+      "TSK-031",
+      "TSK-038"
+    ]
+  },
+  {
+    "idTask": "TSK-026",
+    "description": "Migrazione pipeline DevSecOps e sistemi di identità biometrica su cluster cloud sovrano",
+    "idDipendenti": [
+      "EMP-038",
+      "EMP-039",
+      "EMP-040"
+    ],
+    "priorità": "bassa",
+    "stato": "da iniziare",
+    "deadline": "2027-03-15",
+    "taskCorrelati": [
+      "TSK-002",
+      "TSK-034",
+      "TSK-039"
+    ]
+  },
+  {
+    "idTask": "TSK-027",
+    "description": "Certificazione software avionico secondo standard DO-178C livello A",
+    "idDipendenti": [
+      "EMP-041",
+      "EMP-042",
+      "EMP-043",
+      "EMP-044"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-01-12",
+    "taskCorrelati": [
+      "TSK-029",
+      "TSK-030"
+    ]
+  },
+  {
+    "idTask": "TSK-028",
+    "description": "Addestramento modelli di computer vision per rilevamento anomalie su piste aeroportuali",
+    "idDipendenti": [
+      "EMP-045",
+      "EMP-046",
+      "EMP-047"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-02-19",
+    "taskCorrelati": [
+      "TSK-025",
+      "TSK-032"
+    ]
+  },
+  {
+    "idTask": "TSK-029",
+    "description": "Audit di sicurezza e conformità ISO 9100 per piattaforma di pagamenti protetti",
+    "idDipendenti": [
+      "EMP-048",
+      "EMP-049",
+      "EMP-050"
+    ],
+    "priorità": "alta",
+    "stato": "completato",
+    "deadline": "2026-11-22",
+    "taskCorrelati": [
+      "TSK-027"
+    ]
+  },
+  {
+    "idTask": "TSK-030",
+    "description": "Automazione suite di test Hardware-in-the-Loop per sistemi di sorveglianza non-radar",
+    "idDipendenti": [
+      "EMP-035",
+      "EMP-036",
+      "EMP-037",
+      "EMP-038"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-02-02",
+    "taskCorrelati": [
+      "TSK-027",
+      "TSK-035"
+    ]
+  },
+  {
+    "idTask": "TSK-031",
+    "description": "Sviluppo pipeline di telemetria real-time per operazioni aeroportuali integrate",
+    "idDipendenti": [
+      "EMP-039",
+      "EMP-040",
+      "EMP-041"
+    ],
+    "priorità": "intermedia",
+    "stato": "da iniziare",
+    "deadline": "2027-03-18",
+    "taskCorrelati": [
+      "TSK-025"
+    ]
+  },
+  {
+    "idTask": "TSK-032",
+    "description": "Ottimizzazione algoritmi di riconoscimento biometrico anti-spoofing",
+    "idDipendenti": [
+      "EMP-042",
+      "EMP-043",
+      "EMP-044",
+      "EMP-045"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-01-28",
+    "taskCorrelati": [
+      "TSK-028"
+    ]
+  },
+  {
+    "idTask": "TSK-033",
+    "description": "Piano di supporto logistico integrato per flotta apparati avionici civili",
+    "idDipendenti": [
+      "EMP-046",
+      "EMP-047",
+      "EMP-048"
+    ],
+    "priorità": "bassa",
+    "stato": "in pausa",
+    "deadline": "2027-04-05",
+    "taskCorrelati": []
+  },
+  {
+    "idTask": "TSK-034",
+    "description": "Hardening container Kubernetes e gestione segreti per servizi di identità digitale",
+    "idDipendenti": [
+      "EMP-049",
+      "EMP-050"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-01-16",
+    "taskCorrelati": [
+      "TSK-026"
+    ]
+  },
+  {
+    "idTask": "TSK-035",
+    "description": "Refactoring interfaccia operatore torre di controllo per riduzione carico cognitivo",
+    "idDipendenti": [
+      "EMP-035",
+      "EMP-036",
+      "EMP-037",
+      "EMP-038"
+    ],
+    "priorità": "bassa",
+    "stato": "completato",
+    "deadline": "2026-11-10",
+    "taskCorrelati": [
+      "TSK-030"
+    ]
+  },
+  {
+    "idTask": "TSK-036",
+    "description": "Progetto cross-sede: specifica di sicurezza end-to-end per link di telecomunicazioni satellitari",
+    "idDipendenti": [
+      "EMP-001",
+      "EMP-019",
+      "EMP-046",
+      "EMP-003"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-02-05",
+    "taskCorrelati": [
+      "TSK-001",
+      "TSK-015",
+      "TSK-037"
+    ]
+  },
+  {
+    "idTask": "TSK-037",
+    "description": "Progetto cross-sede: piattaforma unificata di cyber-resilience per asset spaziali e terrestri",
+    "idDipendenti": [
+      "EMP-002",
+      "EMP-018",
+      "EMP-042",
+      "EMP-001"
+    ],
+    "priorità": "alta",
+    "stato": "in corso",
+    "deadline": "2027-03-01",
+    "taskCorrelati": [
+      "TSK-036",
+      "TSK-039"
+    ]
+  },
+  {
+    "idTask": "TSK-038",
+    "description": "Progetto cross-sede: integrazione dati GNSS nei sistemi di gestione traffico aereo europeo",
+    "idDipendenti": [
+      "EMP-005",
+      "EMP-025",
+      "EMP-039",
+      "EMP-021"
+    ],
+    "priorità": "alta",
+    "stato": "da iniziare",
+    "deadline": "2027-03-25",
+    "taskCorrelati": [
+      "TSK-015",
+      "TSK-025",
+      "TSK-040"
+    ]
+  },
+  {
+    "idTask": "TSK-039",
+    "description": "Progetto cross-sede: framework comune DevSecOps e qualità software per divisioni Italia",
+    "idDipendenti": [
+      "EMP-007",
+      "EMP-032",
+      "EMP-043",
+      "EMP-023"
+    ],
+    "priorità": "intermedia",
+    "stato": "in corso",
+    "deadline": "2027-02-22",
+    "taskCorrelati": [
+      "TSK-026",
+      "TSK-037"
+    ]
+  },
+  {
+    "idTask": "TSK-040",
+    "description": "Progetto cross-sede: dimostratore AI per fusione dati radar costieri e satellitari SAR",
+    "idDipendenti": [
+      "EMP-004",
+      "EMP-023",
+      "EMP-044",
+      "EMP-001"
+    ],
+    "priorità": "intermedia",
+    "stato": "da iniziare",
+    "deadline": "2027-04-15",
+    "taskCorrelati": [
+      "TSK-019",
+      "TSK-038"
+    ]
+  }
+]

@@ -1,0 +1,2272 @@
+[
+  {
+    "idUnivoco": "EMP-001",
+    "idAziendale": "THL-FI-101",
+    "nome": "Vasco",
+    "cognome": "Rossi",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Firenze",
+      "CAP": 50127,
+      "indirizzo": {
+        "via": "Viale Alessandro Guidoni",
+        "numeroCivico": "32"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2009,
+    "competenze": [
+      {
+        "nome": "Segnalamento Ferroviario ERTMS",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Systems Engineering",
+        "anniDiEsperienza": 18
+      },
+      {
+        "nome": "Guerra Elettronica",
+        "anniDiEsperienza": 3
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-002",
+    "idAziendale": "THL-FI-102",
+    "nome": "Laura",
+    "cognome": "Pausini",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "PO",
+      "citta": "Prato",
+      "CAP": 59100,
+      "indirizzo": {
+        "via": "Via Roma",
+        "numeroCivico": "12"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2009,
+    "competenze": [
+      {
+        "nome": "Segnalamento Ferroviario ERTMS",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Real-Time OS",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "Sistemi Radar e RF",
+        "anniDiEsperienza": 14
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-003",
+    "idAziendale": "THL-FI-103",
+    "nome": "Cesare",
+    "cognome": "Cremonini",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Cavour",
+        "numeroCivico": "75"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2009,
+    "competenze": [
+      {
+        "nome": "Elaborazione Segnali DSP",
+        "anniDiEsperienza": 11
+      },
+      {
+        "nome": "Crittografia Applicata",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Systems Engineering",
+        "anniDiEsperienza": 3
+      },
+      {
+        "nome": "Cybersecurity Infrastrutture Critiche",
+        "anniDiEsperienza": 13
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-004",
+    "idAziendale": "THL-FI-104",
+    "nome": "Elisa",
+    "cognome": "Toffoli",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Scandicci",
+      "CAP": 50018,
+      "indirizzo": {
+        "via": "Via Pisana",
+        "numeroCivico": "92"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2017,
+    "competenze": [
+      {
+        "nome": "Cybersecurity Infrastrutture Critiche",
+        "anniDiEsperienza": 9
+      },
+      {
+        "nome": "Sicurezza Perimetrale",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Sistemi Embedded C/C++",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Comunicazioni Tattiche",
+        "anniDiEsperienza": 4
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "Tramvia"
+  },
+  {
+    "idUnivoco": "EMP-005",
+    "idAziendale": "THL-FI-105",
+    "nome": "Fabrizio",
+    "cognome": "De André",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Campi Bisenzio",
+      "CAP": 50013,
+      "indirizzo": {
+        "via": "Via Barberinese",
+        "numeroCivico": "15"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2016,
+    "competenze": [
+      {
+        "nome": "Segnalamento Ferroviario ERTMS",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Comando e Controllo C4I",
+        "anniDiEsperienza": 7
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-006",
+    "idAziendale": "THL-FI-106",
+    "nome": "Lucio",
+    "cognome": "Battisti",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Calenzano",
+      "CAP": 50041,
+      "indirizzo": {
+        "via": "Via Vittorio Emanuele",
+        "numeroCivico": "97"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2014,
+    "competenze": [
+      {
+        "nome": "Sistemi Embedded C/C++",
+        "anniDiEsperienza": 12
+      },
+      {
+        "nome": "Elaborazione Segnali DSP",
+        "anniDiEsperienza": 11
+      },
+      {
+        "nome": "Crittografia Applicata",
+        "anniDiEsperienza": 11
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Auto"
+  },
+  {
+    "idUnivoco": "EMP-007",
+    "idAziendale": "THL-FI-107",
+    "nome": "Mina",
+    "cognome": "Mazzini",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Firenze",
+      "CAP": 50134,
+      "indirizzo": {
+        "via": "Via Vittorio Emanuele II",
+        "numeroCivico": "47"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2016,
+    "competenze": [
+      {
+        "nome": "Reti Fibra Ottica Difesa",
+        "anniDiEsperienza": 9
+      },
+      {
+        "nome": "Crittografia Applicata",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Elaborazione Segnali DSP",
+        "anniDiEsperienza": 11
+      },
+      {
+        "nome": "Guerra Elettronica",
+        "anniDiEsperienza": 6
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Treno"
+  },
+  {
+    "idUnivoco": "EMP-008",
+    "idAziendale": "THL-FI-108",
+    "nome": "Tiziano",
+    "cognome": "Ferro",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Bagno a Ripoli",
+      "CAP": 50012,
+      "indirizzo": {
+        "via": "Via Chiantigiana",
+        "numeroCivico": "12"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2019,
+    "competenze": [
+      {
+        "nome": "Systems Engineering",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Cybersecurity Infrastrutture Critiche",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Sistemi Radar e RF",
+        "anniDiEsperienza": 8
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Scooter elettrico"
+  },
+  {
+    "idUnivoco": "EMP-009",
+    "idAziendale": "THL-FI-109",
+    "nome": "Giorgia",
+    "cognome": "Todrani",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "PT",
+      "citta": "Pistoia",
+      "CAP": 51100,
+      "indirizzo": {
+        "via": "Viale Adua",
+        "numeroCivico": "121"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2013,
+    "competenze": [
+      {
+        "nome": "Segnalamento Ferroviario ERTMS",
+        "anniDiEsperienza": 9
+      },
+      {
+        "nome": "Guerra Elettronica",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Real-Time OS",
+        "anniDiEsperienza": 12
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-010",
+    "idAziendale": "THL-FI-110",
+    "nome": "Luciano",
+    "cognome": "Ligabue",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Empoli",
+      "CAP": 50053,
+      "indirizzo": {
+        "via": "Via Ridolfi",
+        "numeroCivico": "106"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2020,
+    "competenze": [
+      {
+        "nome": "Hardware FPGA",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Comunicazioni Tattiche",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "Reti Fibra Ottica Difesa",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Scooter elettrico"
+  },
+  {
+    "idUnivoco": "EMP-011",
+    "idAziendale": "THL-FI-111",
+    "nome": "Andrea",
+    "cognome": "Bocelli",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Firenze",
+      "CAP": 50127,
+      "indirizzo": {
+        "via": "Viale Alessandro Guidoni",
+        "numeroCivico": "44"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2022,
+    "competenze": [
+      {
+        "nome": "Reti Fibra Ottica Difesa",
+        "anniDiEsperienza": 8
+      },
+      {
+        "nome": "Sistemi Embedded C/C++",
+        "anniDiEsperienza": 5
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Autobus"
+  },
+  {
+    "idUnivoco": "EMP-012",
+    "idAziendale": "THL-FI-112",
+    "nome": "Gianna",
+    "cognome": "Nannini",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "PO",
+      "citta": "Prato",
+      "CAP": 59100,
+      "indirizzo": {
+        "via": "Via Roma",
+        "numeroCivico": "6"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2012,
+    "competenze": [
+      {
+        "nome": "Elaborazione Segnali DSP",
+        "anniDiEsperienza": 14
+      },
+      {
+        "nome": "Comunicazioni Tattiche",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Crittografia Applicata",
+        "anniDiEsperienza": 15
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Scooter elettrico"
+  },
+  {
+    "idUnivoco": "EMP-013",
+    "idAziendale": "THL-FI-113",
+    "nome": "Max",
+    "cognome": "Pezzali",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Cavour",
+        "numeroCivico": "71"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2025,
+    "competenze": [
+      {
+        "nome": "Sistemi Radar e RF",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Comando e Controllo C4I",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Autobus"
+  },
+  {
+    "idUnivoco": "EMP-014",
+    "idAziendale": "THL-FI-114",
+    "nome": "Claudio",
+    "cognome": "Baglioni",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Scandicci",
+      "CAP": 50018,
+      "indirizzo": {
+        "via": "Via Pisana",
+        "numeroCivico": "45"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2025,
+    "competenze": [
+      {
+        "nome": "Hardware FPGA",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Architettura Sistemi di Difesa",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Comunicazioni Tattiche",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Treno"
+  },
+  {
+    "idUnivoco": "EMP-015",
+    "idAziendale": "THL-FI-115",
+    "nome": "Franco",
+    "cognome": "Battiato",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Campi Bisenzio",
+      "CAP": 50013,
+      "indirizzo": {
+        "via": "Via Barberinese",
+        "numeroCivico": "24"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2011,
+    "competenze": [
+      {
+        "nome": "Crittografia Applicata",
+        "anniDiEsperienza": 16
+      },
+      {
+        "nome": "Systems Engineering",
+        "anniDiEsperienza": 18
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-016",
+    "idAziendale": "THL-FI-116",
+    "nome": "Lucio",
+    "cognome": "Dalla",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Calenzano",
+      "CAP": 50041,
+      "indirizzo": {
+        "via": "Via Vittorio Emanuele",
+        "numeroCivico": "139"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2022,
+    "competenze": [
+      {
+        "nome": "Sistemi Radar e RF",
+        "anniDiEsperienza": 3
+      },
+      {
+        "nome": "Sistemi Embedded C/C++",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Elaborazione Segnali DSP",
+        "anniDiEsperienza": 5
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Tramvia"
+  },
+  {
+    "idUnivoco": "EMP-017",
+    "idAziendale": "THL-FI-117",
+    "nome": "Pino",
+    "cognome": "Daniele",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Firenze",
+      "CAP": 50134,
+      "indirizzo": {
+        "via": "Via Vittorio Emanuele II",
+        "numeroCivico": "67"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "CAP": 50019,
+      "indirizzo": {
+        "via": "Via Lucchese",
+        "numeroCivico": "33"
+      }
+    },
+    "annoAssunzione": 2016,
+    "competenze": [
+      {
+        "nome": "Architettura Sistemi di Difesa",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Sistemi Radar e RF",
+        "anniDiEsperienza": 10
+      },
+      {
+        "nome": "Real-Time OS",
+        "anniDiEsperienza": 4
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Tramvia"
+  },
+  {
+    "idUnivoco": "EMP-018",
+    "idAziendale": "THL-TO-201",
+    "nome": "Freddie",
+    "cognome": "Mercury",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Moncalieri",
+      "CAP": 10024,
+      "indirizzo": {
+        "via": "Via Sestriere",
+        "numeroCivico": "19"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2016,
+    "competenze": [
+      {
+        "nome": "Modellazione FEM",
+        "anniDiEsperienza": 9
+      },
+      {
+        "nome": "Moduli Orbitali Pressurizzati",
+        "anniDiEsperienza": 4
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Treno"
+  },
+  {
+    "idUnivoco": "EMP-019",
+    "idAziendale": "THL-TO-202",
+    "nome": "Taylor",
+    "cognome": "Swift",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Settimo Torinese",
+      "CAP": 10036,
+      "indirizzo": {
+        "via": "Via Italia",
+        "numeroCivico": "128"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2015,
+    "competenze": [
+      {
+        "nome": "Software di Volo Spaziale",
+        "anniDiEsperienza": 8
+      },
+      {
+        "nome": "Navigazione Satellitare GNSS",
+        "anniDiEsperienza": 13
+      },
+      {
+        "nome": "Sistemi di Propulsione Orbitale",
+        "anniDiEsperienza": 7
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Metropolitana"
+  },
+  {
+    "idUnivoco": "EMP-020",
+    "idAziendale": "THL-TO-203",
+    "nome": "David",
+    "cognome": "Bowie",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Orbassano",
+      "CAP": 10043,
+      "indirizzo": {
+        "via": "Via Roma",
+        "numeroCivico": "28"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2022,
+    "competenze": [
+      {
+        "nome": "Controllo Assetto AOCS",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Missioni Interplanetarie",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Software di Volo Spaziale",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Materiali Compositi Aerospaziali",
+        "anniDiEsperienza": 6
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Metropolitana"
+  },
+  {
+    "idUnivoco": "EMP-021",
+    "idAziendale": "THL-TO-204",
+    "nome": "Adele",
+    "cognome": "Adkins",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10138,
+      "indirizzo": {
+        "via": "Corso Francia",
+        "numeroCivico": "107"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2019,
+    "competenze": [
+      {
+        "nome": "Integrazione Sistemi Satellitari",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Navigazione Satellitare GNSS",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "AIT (Assembly, Integration & Testing)",
+        "anniDiEsperienza": 4
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Tram"
+  },
+  {
+    "idUnivoco": "EMP-022",
+    "idAziendale": "THL-TO-205",
+    "nome": "Michael",
+    "cognome": "Jackson",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Collegno",
+      "CAP": 10093,
+      "indirizzo": {
+        "via": "Viale XXIV Maggio",
+        "numeroCivico": "122"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2016,
+    "competenze": [
+      {
+        "nome": "Navigazione Satellitare GNSS",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Ingegneria Aerospaziale",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Modellazione FEM",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "AIT (Assembly, Integration & Testing)",
+        "anniDiEsperienza": 3
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Auto"
+  },
+  {
+    "idUnivoco": "EMP-023",
+    "idAziendale": "THL-TO-206",
+    "nome": "Elton",
+    "cognome": "John",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10121,
+      "indirizzo": {
+        "via": "Via Cernaia",
+        "numeroCivico": "127"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2015,
+    "competenze": [
+      {
+        "nome": "MATLAB e Simulink",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Integrazione Sistemi Satellitari",
+        "anniDiEsperienza": 7
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "A piedi"
+  },
+  {
+    "idUnivoco": "EMP-024",
+    "idAziendale": "THL-TO-207",
+    "nome": "Paul",
+    "cognome": "McCartney",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Rivoli",
+      "CAP": 10098,
+      "indirizzo": {
+        "via": "Corso Susa",
+        "numeroCivico": "120"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2018,
+    "competenze": [
+      {
+        "nome": "Telecomunicazioni Spaziali",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Navigazione Satellitare GNSS",
+        "anniDiEsperienza": 10
+      },
+      {
+        "nome": "Software di Volo Spaziale",
+        "anniDiEsperienza": 9
+      },
+      {
+        "nome": "Osservazione della Terra SAR",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "Tram"
+  },
+  {
+    "idUnivoco": "EMP-025",
+    "idAziendale": "THL-TO-208",
+    "nome": "John",
+    "cognome": "Lennon",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Grugliasco",
+      "CAP": 10095,
+      "indirizzo": {
+        "via": "Corso Torino",
+        "numeroCivico": "18"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2010,
+    "competenze": [
+      {
+        "nome": "MATLAB e Simulink",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Ingegneria Aerospaziale",
+        "anniDiEsperienza": 3
+      },
+      {
+        "nome": "AIT (Assembly, Integration & Testing)",
+        "anniDiEsperienza": 20
+      },
+      {
+        "nome": "Moduli Orbitali Pressurizzati",
+        "anniDiEsperienza": 3
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "A piedi"
+  },
+  {
+    "idUnivoco": "EMP-026",
+    "idAziendale": "THL-TO-209",
+    "nome": "Kurt",
+    "cognome": "Cobain",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Venaria Reale",
+      "CAP": 10078,
+      "indirizzo": {
+        "via": "Corso Garibaldi",
+        "numeroCivico": "64"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2021,
+    "competenze": [
+      {
+        "nome": "Moduli Orbitali Pressurizzati",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Analisi Termica e Strutturale",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Software di Volo Spaziale",
+        "anniDiEsperienza": 5
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Tram"
+  },
+  {
+    "idUnivoco": "EMP-027",
+    "idAziendale": "THL-TO-210",
+    "nome": "Amy",
+    "cognome": "Winehouse",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10143,
+      "indirizzo": {
+        "via": "Corso Tassoni",
+        "numeroCivico": "70"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2015,
+    "competenze": [
+      {
+        "nome": "AIT (Assembly, Integration & Testing)",
+        "anniDiEsperienza": 11
+      },
+      {
+        "nome": "Integrazione Sistemi Satellitari",
+        "anniDiEsperienza": 11
+      },
+      {
+        "nome": "Program Management Spaziale",
+        "anniDiEsperienza": 5
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Tram"
+  },
+  {
+    "idUnivoco": "EMP-028",
+    "idAziendale": "THL-TO-211",
+    "nome": "Whitney",
+    "cognome": "Houston",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Moncalieri",
+      "CAP": 10024,
+      "indirizzo": {
+        "via": "Via Sestriere",
+        "numeroCivico": "22"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2009,
+    "competenze": [
+      {
+        "nome": "Program Management Spaziale",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "AIT (Assembly, Integration & Testing)",
+        "anniDiEsperienza": 17
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-029",
+    "idAziendale": "THL-TO-212",
+    "nome": "Frank",
+    "cognome": "Sinatra",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Settimo Torinese",
+      "CAP": 10036,
+      "indirizzo": {
+        "via": "Via Italia",
+        "numeroCivico": "93"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2011,
+    "competenze": [
+      {
+        "nome": "Analisi Termica e Strutturale",
+        "anniDiEsperienza": 10
+      },
+      {
+        "nome": "Program Management Spaziale",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Missioni Interplanetarie",
+        "anniDiEsperienza": 10
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "Metropolitana"
+  },
+  {
+    "idUnivoco": "EMP-030",
+    "idAziendale": "THL-TO-213",
+    "nome": "Elvis",
+    "cognome": "Presley",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Orbassano",
+      "CAP": 10043,
+      "indirizzo": {
+        "via": "Via Roma",
+        "numeroCivico": "38"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2017,
+    "competenze": [
+      {
+        "nome": "Telecomunicazioni Spaziali",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Software di Volo Spaziale",
+        "anniDiEsperienza": 4
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "Tram"
+  },
+  {
+    "idUnivoco": "EMP-031",
+    "idAziendale": "THL-TO-214",
+    "nome": "Bob",
+    "cognome": "Dylan",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10138,
+      "indirizzo": {
+        "via": "Corso Francia",
+        "numeroCivico": "56"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2017,
+    "competenze": [
+      {
+        "nome": "AIT (Assembly, Integration & Testing)",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Osservazione della Terra SAR",
+        "anniDiEsperienza": 11
+      },
+      {
+        "nome": "Controllo Assetto AOCS",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "Ingegneria Aerospaziale",
+        "anniDiEsperienza": 5
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Metropolitana"
+  },
+  {
+    "idUnivoco": "EMP-032",
+    "idAziendale": "THL-TO-215",
+    "nome": "Bruce",
+    "cognome": "Springsteen",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Collegno",
+      "CAP": 10093,
+      "indirizzo": {
+        "via": "Viale XXIV Maggio",
+        "numeroCivico": "89"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2013,
+    "competenze": [
+      {
+        "nome": "Osservazione della Terra SAR",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "AIT (Assembly, Integration & Testing)",
+        "anniDiEsperienza": 9
+      },
+      {
+        "nome": "Materiali Compositi Aerospaziali",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Metropolitana"
+  },
+  {
+    "idUnivoco": "EMP-033",
+    "idAziendale": "THL-TO-216",
+    "nome": "Stevie",
+    "cognome": "Wonder",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10121,
+      "indirizzo": {
+        "via": "Via Cernaia",
+        "numeroCivico": "42"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2010,
+    "competenze": [
+      {
+        "nome": "Controllo Assetto AOCS",
+        "anniDiEsperienza": 10
+      },
+      {
+        "nome": "Program Management Spaziale",
+        "anniDiEsperienza": 12
+      },
+      {
+        "nome": "Ingegneria Aerospaziale",
+        "anniDiEsperienza": 2
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-034",
+    "idAziendale": "THL-TO-217",
+    "nome": "Aretha",
+    "cognome": "Franklin",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Rivoli",
+      "CAP": 10098,
+      "indirizzo": {
+        "via": "Corso Susa",
+        "numeroCivico": "67"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "CAP": 10146,
+      "indirizzo": {
+        "via": "Strada Antica di Collegno",
+        "numeroCivico": "253"
+      }
+    },
+    "annoAssunzione": 2012,
+    "competenze": [
+      {
+        "nome": "Telecomunicazioni Spaziali",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Osservazione della Terra SAR",
+        "anniDiEsperienza": 14
+      },
+      {
+        "nome": "Navigazione Satellitare GNSS",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Program Management Spaziale",
+        "anniDiEsperienza": 6
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "Tram"
+  },
+  {
+    "idUnivoco": "EMP-035",
+    "idAziendale": "THL-MI-301",
+    "nome": "Eros",
+    "cognome": "Ramazzotti",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Melzo",
+      "CAP": 20066,
+      "indirizzo": {
+        "via": "Via Giacomo Matteotti",
+        "numeroCivico": "109"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2016,
+    "competenze": [
+      {
+        "nome": "Intelligenza Artificiale e Machine Learning",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "DevSecOps",
+        "anniDiEsperienza": 8
+      },
+      {
+        "nome": "Data Engineering e Telemetry",
+        "anniDiEsperienza": 4
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-036",
+    "idAziendale": "THL-MI-302",
+    "nome": "Billie",
+    "cognome": "Eilish",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Pioltello",
+      "CAP": 20096,
+      "indirizzo": {
+        "via": "Via Roma",
+        "numeroCivico": "121"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2020,
+    "competenze": [
+      {
+        "nome": "Cloud Sovrano e Kubernetes",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Gestione Traffico Aereo (ATM)",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "Supporto Logistico Integrato",
+        "anniDiEsperienza": 6
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-037",
+    "idAziendale": "THL-MI-303",
+    "nome": "Marco",
+    "cognome": "Mengoni",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Cassina de' Pecchi",
+      "CAP": 20051,
+      "indirizzo": {
+        "via": "Via Cardinale Ferrari",
+        "numeroCivico": "21"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2017,
+    "competenze": [
+      {
+        "nome": "Supporto Logistico Integrato",
+        "anniDiEsperienza": 3
+      },
+      {
+        "nome": "Gestione Traffico Aereo (ATM)",
+        "anniDiEsperienza": 10
+      },
+      {
+        "nome": "Sistemi di Sorveglianza Non-Radar",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Identità Digitale e Biometria",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 1,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-038",
+    "idAziendale": "THL-MI-304",
+    "nome": "Dua",
+    "cognome": "Lipa",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Vimodrone",
+      "CAP": 20055,
+      "indirizzo": {
+        "via": "Via Padana Superiore",
+        "numeroCivico": "115"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2020,
+    "competenze": [
+      {
+        "nome": "Intelligenza Artificiale e Machine Learning",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "DevSecOps",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Verifica e Validazione Avionica",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "Automazione Test Hardware-in-the-Loop",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-039",
+    "idAziendale": "THL-MI-305",
+    "nome": "Annalisa",
+    "cognome": "Scarrone",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MB",
+      "citta": "Brugherio",
+      "CAP": 20861,
+      "indirizzo": {
+        "via": "Viale Lombardia",
+        "numeroCivico": "141"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2015,
+    "competenze": [
+      {
+        "nome": "Certificazione Avionica DO-178C",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Supporto Logistico Integrato",
+        "anniDiEsperienza": 11
+      },
+      {
+        "nome": "Python e Computer Vision",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Verifica e Validazione Avionica",
+        "anniDiEsperienza": 12
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-040",
+    "idAziendale": "THL-MI-306",
+    "nome": "Elodie",
+    "cognome": "Di Patrizi",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Milano",
+      "CAP": 20124,
+      "indirizzo": {
+        "via": "Via Melchiorre Gioia",
+        "numeroCivico": "83"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2022,
+    "competenze": [
+      {
+        "nome": "Verifica e Validazione Avionica",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Sicurezza Applicativa",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Certificazione Avionica DO-178C",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Intelligenza Artificiale e Machine Learning",
+        "anniDiEsperienza": 6
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "Scooter elettrico"
+  },
+  {
+    "idUnivoco": "EMP-041",
+    "idAziendale": "THL-MI-307",
+    "nome": "Alessandro",
+    "cognome": "Mahmood",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Milano",
+      "CAP": 20131,
+      "indirizzo": {
+        "via": "Viale Abruzzi",
+        "numeroCivico": "81"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2021,
+    "competenze": [
+      {
+        "nome": "Verifica e Validazione Avionica",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Identità Digitale e Biometria",
+        "anniDiEsperienza": 7
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-042",
+    "idAziendale": "THL-MI-308",
+    "nome": "Damiano",
+    "cognome": "David",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Cernusco sul Naviglio",
+      "CAP": 20063,
+      "indirizzo": {
+        "via": "Via Giuseppe Verdi",
+        "numeroCivico": "86"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2023,
+    "competenze": [
+      {
+        "nome": "DevSecOps",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Sicurezza Applicativa",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Cloud Sovrano e Kubernetes",
+        "anniDiEsperienza": 6
+      },
+      {
+        "nome": "Sistemi di Pagamento Protetti",
+        "anniDiEsperienza": 1
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Auto elettrica"
+  },
+  {
+    "idUnivoco": "EMP-043",
+    "idAziendale": "THL-MI-309",
+    "nome": "Lorenzo",
+    "cognome": "Cherubini",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MB",
+      "citta": "Monza",
+      "CAP": 20900,
+      "indirizzo": {
+        "via": "Via Italia",
+        "numeroCivico": "89"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2011,
+    "competenze": [
+      {
+        "nome": "Cloud Sovrano e Kubernetes",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Sistemi di Pagamento Protetti",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Intelligenza Artificiale e Machine Learning",
+        "anniDiEsperienza": 2
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "A piedi"
+  },
+  {
+    "idUnivoco": "EMP-044",
+    "idAziendale": "THL-MI-310",
+    "nome": "Ed",
+    "cognome": "Sheeran",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Milano",
+        "numeroCivico": "22"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2023,
+    "competenze": [
+      {
+        "nome": "Sistemi di Pagamento Protetti",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Cloud Sovrano e Kubernetes",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "DevSecOps",
+        "anniDiEsperienza": 6
+      }
+    ],
+    "numeroGiorniMaxSmart": 4,
+    "mezzoDiTrasportoPreferito": "Metropolitana"
+  },
+  {
+    "idUnivoco": "EMP-045",
+    "idAziendale": "THL-MI-311",
+    "nome": "Bruno",
+    "cognome": "Mars",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Melzo",
+      "CAP": 20066,
+      "indirizzo": {
+        "via": "Via Giacomo Matteotti",
+        "numeroCivico": "31"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2022,
+    "competenze": [
+      {
+        "nome": "Gestione Operazioni Aeroportuali",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Gestione Traffico Aereo (ATM)",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Sicurezza Applicativa",
+        "anniDiEsperienza": 4
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-046",
+    "idAziendale": "THL-MI-312",
+    "nome": "Harry",
+    "cognome": "Styles",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Pioltello",
+      "CAP": 20096,
+      "indirizzo": {
+        "via": "Via Roma",
+        "numeroCivico": "122"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2025,
+    "competenze": [
+      {
+        "nome": "Gestione Operazioni Aeroportuali",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Verifica e Validazione Avionica",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Data Engineering e Telemetry",
+        "anniDiEsperienza": 5
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Scooter elettrico"
+  },
+  {
+    "idUnivoco": "EMP-047",
+    "idAziendale": "THL-MI-313",
+    "nome": "Ariana",
+    "cognome": "Grande",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Cassina de' Pecchi",
+      "CAP": 20051,
+      "indirizzo": {
+        "via": "Via Cardinale Ferrari",
+        "numeroCivico": "125"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2023,
+    "competenze": [
+      {
+        "nome": "Sicurezza Applicativa",
+        "anniDiEsperienza": 5
+      },
+      {
+        "nome": "Sistemi di Pagamento Protetti",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Gestione Operazioni Aeroportuali",
+        "anniDiEsperienza": 2
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "A piedi"
+  },
+  {
+    "idUnivoco": "EMP-048",
+    "idAziendale": "THL-MI-314",
+    "nome": "Sabrina",
+    "cognome": "Carpenter",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Vimodrone",
+      "CAP": 20055,
+      "indirizzo": {
+        "via": "Via Padana Superiore",
+        "numeroCivico": "23"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2018,
+    "competenze": [
+      {
+        "nome": "Supporto Logistico Integrato",
+        "anniDiEsperienza": 2
+      },
+      {
+        "nome": "Python e Computer Vision",
+        "anniDiEsperienza": 3
+      },
+      {
+        "nome": "Sicurezza Applicativa",
+        "anniDiEsperienza": 3
+      }
+    ],
+    "numeroGiorniMaxSmart": 2,
+    "mezzoDiTrasportoPreferito": "A piedi"
+  },
+  {
+    "idUnivoco": "EMP-049",
+    "idAziendale": "THL-MI-315",
+    "nome": "Olivia",
+    "cognome": "Rodrigo",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MB",
+      "citta": "Brugherio",
+      "CAP": 20861,
+      "indirizzo": {
+        "via": "Viale Lombardia",
+        "numeroCivico": "43"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2015,
+    "competenze": [
+      {
+        "nome": "Data Engineering e Telemetry",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "Python e Computer Vision",
+        "anniDiEsperienza": 1
+      },
+      {
+        "nome": "Sicurezza Applicativa",
+        "anniDiEsperienza": 4
+      },
+      {
+        "nome": "Cloud Sovrano e Kubernetes",
+        "anniDiEsperienza": 7
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Bicicletta"
+  },
+  {
+    "idUnivoco": "EMP-050",
+    "idAziendale": "THL-MI-316",
+    "nome": "Miley",
+    "cognome": "Cyrus",
+    "domicilio": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Milano",
+      "CAP": 20124,
+      "indirizzo": {
+        "via": "Via Melchiorre Gioia",
+        "numeroCivico": "9"
+      }
+    },
+    "sedeAzienda": {
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Gorgonzola",
+      "CAP": 20064,
+      "indirizzo": {
+        "via": "Via Enrico Mattei",
+        "numeroCivico": "1"
+      }
+    },
+    "annoAssunzione": 2021,
+    "competenze": [
+      {
+        "nome": "Gestione Qualità ISO 9100",
+        "anniDiEsperienza": 7
+      },
+      {
+        "nome": "Identità Digitale e Biometria",
+        "anniDiEsperienza": 7
+      }
+    ],
+    "numeroGiorniMaxSmart": 3,
+    "mezzoDiTrasportoPreferito": "Auto"
+  }
+]

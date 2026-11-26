@@ -1,0 +1,1147 @@
+[
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 11102,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-002",
+    "idPostazione": 11104,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-001",
+    "idPostazione": 11204,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-017",
+    "idPostazione": 12101,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-015",
+    "idPostazione": 12104,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-005",
+    "idPostazione": 12201,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-010",
+    "idPostazione": 12202,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-004",
+    "idPostazione": 12203,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-006",
+    "idPostazione": 12204,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-009",
+    "idPostazione": 13101,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-007",
+    "idPostazione": 13203,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 21101,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-024",
+    "idPostazione": 21103,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-026",
+    "idPostazione": 21201,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-022",
+    "idPostazione": 22201,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 23102,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-019",
+    "idPostazione": 23203,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-050",
+    "idPostazione": 31101,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-043",
+    "idPostazione": 31102,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-040",
+    "idPostazione": 31103,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-039",
+    "idPostazione": 31104,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-045",
+    "idPostazione": 31201,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-037",
+    "idPostazione": 32203,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-035",
+    "idPostazione": 33203,
+    "data": "2026-11-30"
+  },
+  {
+    "idDipendente": "EMP-009",
+    "idPostazione": 11102,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-016",
+    "idPostazione": 11103,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-013",
+    "idPostazione": 11104,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-014",
+    "idPostazione": 11202,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-017",
+    "idPostazione": 11204,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-007",
+    "idPostazione": 12102,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-008",
+    "idPostazione": 12103,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-002",
+    "idPostazione": 12104,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-001",
+    "idPostazione": 12201,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-005",
+    "idPostazione": 13101,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-006",
+    "idPostazione": 13102,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-015",
+    "idPostazione": 13201,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-010",
+    "idPostazione": 13202,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-027",
+    "idPostazione": 21102,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-031",
+    "idPostazione": 21103,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-025",
+    "idPostazione": 21204,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-033",
+    "idPostazione": 22101,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-021",
+    "idPostazione": 22202,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-019",
+    "idPostazione": 22203,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 23104,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 23203,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-036",
+    "idPostazione": 31101,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-044",
+    "idPostazione": 31102,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-041",
+    "idPostazione": 31103,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-039",
+    "idPostazione": 31105,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-047",
+    "idPostazione": 31201,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-040",
+    "idPostazione": 31203,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-043",
+    "idPostazione": 32203,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-049",
+    "idPostazione": 33102,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-048",
+    "idPostazione": 33201,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-045",
+    "idPostazione": 33203,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-046",
+    "idPostazione": 33204,
+    "data": "2026-12-01"
+  },
+  {
+    "idDipendente": "EMP-010",
+    "idPostazione": 11204,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-017",
+    "idPostazione": 12103,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-015",
+    "idPostazione": 12202,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-014",
+    "idPostazione": 13102,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 13104,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-016",
+    "idPostazione": 13201,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-019",
+    "idPostazione": 21105,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-018",
+    "idPostazione": 21201,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-033",
+    "idPostazione": 21202,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-026",
+    "idPostazione": 21203,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-031",
+    "idPostazione": 21204,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 22104,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-022",
+    "idPostazione": 22201,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-030",
+    "idPostazione": 23101,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-021",
+    "idPostazione": 23104,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-027",
+    "idPostazione": 23203,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-045",
+    "idPostazione": 31102,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-037",
+    "idPostazione": 31103,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-044",
+    "idPostazione": 31104,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-050",
+    "idPostazione": 31204,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-043",
+    "idPostazione": 32203,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-047",
+    "idPostazione": 33101,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-035",
+    "idPostazione": 33202,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-036",
+    "idPostazione": 33204,
+    "data": "2026-12-02"
+  },
+  {
+    "idDipendente": "EMP-006",
+    "idPostazione": 11101,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-010",
+    "idPostazione": 11102,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-015",
+    "idPostazione": 11103,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-009",
+    "idPostazione": 11104,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 11202,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-013",
+    "idPostazione": 11204,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-005",
+    "idPostazione": 12103,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-016",
+    "idPostazione": 13102,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-014",
+    "idPostazione": 13202,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-008",
+    "idPostazione": 13204,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-031",
+    "idPostazione": 21101,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-034",
+    "idPostazione": 21102,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 21104,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-033",
+    "idPostazione": 21105,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-021",
+    "idPostazione": 21202,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-019",
+    "idPostazione": 22203,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-025",
+    "idPostazione": 22204,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-018",
+    "idPostazione": 23102,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-027",
+    "idPostazione": 23103,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-022",
+    "idPostazione": 23104,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 23202,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-024",
+    "idPostazione": 23203,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-047",
+    "idPostazione": 31105,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-038",
+    "idPostazione": 32103,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-037",
+    "idPostazione": 32104,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-035",
+    "idPostazione": 32201,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-048",
+    "idPostazione": 32202,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-041",
+    "idPostazione": 32203,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-039",
+    "idPostazione": 33103,
+    "data": "2026-12-03"
+  },
+  {
+    "idDipendente": "EMP-001",
+    "idPostazione": 11101,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-007",
+    "idPostazione": 11201,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-004",
+    "idPostazione": 12104,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-014",
+    "idPostazione": 12201,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 13104,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-029",
+    "idPostazione": 21102,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 21105,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-031",
+    "idPostazione": 22204,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-033",
+    "idPostazione": 23102,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-037",
+    "idPostazione": 31201,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-036",
+    "idPostazione": 31203,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-035",
+    "idPostazione": 33202,
+    "data": "2026-12-04"
+  },
+  {
+    "idDipendente": "EMP-007",
+    "idPostazione": 11202,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-017",
+    "idPostazione": 11203,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-013",
+    "idPostazione": 13101,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-005",
+    "idPostazione": 13102,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-001",
+    "idPostazione": 13201,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 13202,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-006",
+    "idPostazione": 13203,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-018",
+    "idPostazione": 21103,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-022",
+    "idPostazione": 21105,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-031",
+    "idPostazione": 21203,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-033",
+    "idPostazione": 22101,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-030",
+    "idPostazione": 22102,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 22203,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-019",
+    "idPostazione": 23103,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 23104,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-024",
+    "idPostazione": 23202,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-040",
+    "idPostazione": 31105,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-039",
+    "idPostazione": 31201,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-038",
+    "idPostazione": 32103,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-047",
+    "idPostazione": 32104,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-036",
+    "idPostazione": 32204,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-035",
+    "idPostazione": 33104,
+    "data": "2026-12-07"
+  },
+  {
+    "idDipendente": "EMP-005",
+    "idPostazione": 11101,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-004",
+    "idPostazione": 11103,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-013",
+    "idPostazione": 11104,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-014",
+    "idPostazione": 11105,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 13201,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-006",
+    "idPostazione": 13203,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-002",
+    "idPostazione": 13204,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-021",
+    "idPostazione": 21102,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-033",
+    "idPostazione": 21204,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 22202,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-025",
+    "idPostazione": 23101,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-047",
+    "idPostazione": 31101,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-037",
+    "idPostazione": 31104,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-041",
+    "idPostazione": 31105,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-048",
+    "idPostazione": 31201,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-035",
+    "idPostazione": 32101,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-043",
+    "idPostazione": 32102,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-038",
+    "idPostazione": 32103,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-036",
+    "idPostazione": 32202,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-045",
+    "idPostazione": 32203,
+    "data": "2026-12-08"
+  },
+  {
+    "idDipendente": "EMP-007",
+    "idPostazione": 11101,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-005",
+    "idPostazione": 12102,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-010",
+    "idPostazione": 12201,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-013",
+    "idPostazione": 12203,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-006",
+    "idPostazione": 12204,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 13104,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-015",
+    "idPostazione": 13202,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 21104,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-022",
+    "idPostazione": 21204,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-018",
+    "idPostazione": 22102,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 22104,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-027",
+    "idPostazione": 22202,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-019",
+    "idPostazione": 22204,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-024",
+    "idPostazione": 23102,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-031",
+    "idPostazione": 23202,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-029",
+    "idPostazione": 23204,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-050",
+    "idPostazione": 31201,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-047",
+    "idPostazione": 32103,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-039",
+    "idPostazione": 32104,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-035",
+    "idPostazione": 33201,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-044",
+    "idPostazione": 33203,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-037",
+    "idPostazione": 33204,
+    "data": "2026-12-09"
+  },
+  {
+    "idDipendente": "EMP-008",
+    "idPostazione": 11101,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-002",
+    "idPostazione": 11102,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-001",
+    "idPostazione": 11103,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-009",
+    "idPostazione": 11104,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-017",
+    "idPostazione": 11105,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-007",
+    "idPostazione": 11202,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-014",
+    "idPostazione": 12101,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-006",
+    "idPostazione": 12103,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-005",
+    "idPostazione": 12202,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-003",
+    "idPostazione": 13103,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-031",
+    "idPostazione": 21202,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-019",
+    "idPostazione": 22102,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-034",
+    "idPostazione": 22104,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-021",
+    "idPostazione": 22201,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-026",
+    "idPostazione": 23101,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-025",
+    "idPostazione": 23104,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 23202,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-037",
+    "idPostazione": 31105,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-039",
+    "idPostazione": 31201,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-036",
+    "idPostazione": 31203,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-049",
+    "idPostazione": 32104,
+    "data": "2026-12-10"
+  },
+  {
+    "idDipendente": "EMP-008",
+    "idPostazione": 11104,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-001",
+    "idPostazione": 11105,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-016",
+    "idPostazione": 12104,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-007",
+    "idPostazione": 12203,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-002",
+    "idPostazione": 12204,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-010",
+    "idPostazione": 13101,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-014",
+    "idPostazione": 13103,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-015",
+    "idPostazione": 13202,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-017",
+    "idPostazione": 13204,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-032",
+    "idPostazione": 21102,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-020",
+    "idPostazione": 22103,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-021",
+    "idPostazione": 22202,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-029",
+    "idPostazione": 23204,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-043",
+    "idPostazione": 31101,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-045",
+    "idPostazione": 31104,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-049",
+    "idPostazione": 31203,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-040",
+    "idPostazione": 32101,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-044",
+    "idPostazione": 32202,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-039",
+    "idPostazione": 32204,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-048",
+    "idPostazione": 33101,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-038",
+    "idPostazione": 33103,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-047",
+    "idPostazione": 33202,
+    "data": "2026-12-11"
+  },
+  {
+    "idDipendente": "EMP-046",
+    "idPostazione": 33203,
+    "data": "2026-12-11"
+  }
+]

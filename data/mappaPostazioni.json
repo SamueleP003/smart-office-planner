@@ -1,0 +1,709 @@
+{
+  "sede": [
+    {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Toscana",
+        "provincia": "FI",
+        "citta": "Sesto Fiorentino",
+        "CAP": 50019,
+        "indirizzo": {
+          "via": "Via Lucchese",
+          "numeroCivico": "33"
+        }
+      },
+      "piani": [
+        {
+          "piano": 1,
+          "aree": [
+            {
+              "id": 111,
+              "postazioni": [
+                {
+                  "idPostazione": 11101,
+                  "postazioniVicine": [
+                    11102,
+                    11104
+                  ]
+                },
+                {
+                  "idPostazione": 11102,
+                  "postazioniVicine": [
+                    11101,
+                    11103,
+                    11105
+                  ]
+                },
+                {
+                  "idPostazione": 11103,
+                  "postazioniVicine": [
+                    11102
+                  ]
+                },
+                {
+                  "idPostazione": 11104,
+                  "postazioniVicine": [
+                    11101,
+                    11105
+                  ]
+                },
+                {
+                  "idPostazione": 11105,
+                  "postazioniVicine": [
+                    11102,
+                    11104
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 112,
+              "postazioni": [
+                {
+                  "idPostazione": 11201,
+                  "postazioniVicine": [
+                    11202,
+                    11203
+                  ]
+                },
+                {
+                  "idPostazione": 11202,
+                  "postazioniVicine": [
+                    11201,
+                    11204
+                  ]
+                },
+                {
+                  "idPostazione": 11203,
+                  "postazioniVicine": [
+                    11201,
+                    11204
+                  ]
+                },
+                {
+                  "idPostazione": 11204,
+                  "postazioniVicine": [
+                    11202,
+                    11203
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "piano": 2,
+          "aree": [
+            {
+              "id": 121,
+              "postazioni": [
+                {
+                  "idPostazione": 12101,
+                  "postazioniVicine": [
+                    12102,
+                    12103
+                  ]
+                },
+                {
+                  "idPostazione": 12102,
+                  "postazioniVicine": [
+                    12101,
+                    12104
+                  ]
+                },
+                {
+                  "idPostazione": 12103,
+                  "postazioniVicine": [
+                    12101,
+                    12104
+                  ]
+                },
+                {
+                  "idPostazione": 12104,
+                  "postazioniVicine": [
+                    12102,
+                    12103
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 122,
+              "postazioni": [
+                {
+                  "idPostazione": 12201,
+                  "postazioniVicine": [
+                    12202,
+                    12203
+                  ]
+                },
+                {
+                  "idPostazione": 12202,
+                  "postazioniVicine": [
+                    12201,
+                    12204
+                  ]
+                },
+                {
+                  "idPostazione": 12203,
+                  "postazioniVicine": [
+                    12201,
+                    12204
+                  ]
+                },
+                {
+                  "idPostazione": 12204,
+                  "postazioniVicine": [
+                    12202,
+                    12203
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "piano": 3,
+          "aree": [
+            {
+              "id": 131,
+              "postazioni": [
+                {
+                  "idPostazione": 13101,
+                  "postazioniVicine": [
+                    13102,
+                    13103
+                  ]
+                },
+                {
+                  "idPostazione": 13102,
+                  "postazioniVicine": [
+                    13101,
+                    13104
+                  ]
+                },
+                {
+                  "idPostazione": 13103,
+                  "postazioniVicine": [
+                    13101,
+                    13104
+                  ]
+                },
+                {
+                  "idPostazione": 13104,
+                  "postazioniVicine": [
+                    13102,
+                    13103
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 132,
+              "postazioni": [
+                {
+                  "idPostazione": 13201,
+                  "postazioniVicine": [
+                    13202,
+                    13203
+                  ]
+                },
+                {
+                  "idPostazione": 13202,
+                  "postazioniVicine": [
+                    13201,
+                    13204
+                  ]
+                },
+                {
+                  "idPostazione": 13203,
+                  "postazioniVicine": [
+                    13201,
+                    13204
+                  ]
+                },
+                {
+                  "idPostazione": 13204,
+                  "postazioniVicine": [
+                    13202,
+                    13203
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Piemonte",
+        "provincia": "TO",
+        "citta": "Torino",
+        "CAP": 10146,
+        "indirizzo": {
+          "via": "Strada Antica di Collegno",
+          "numeroCivico": "253"
+        }
+      },
+      "piani": [
+        {
+          "piano": 1,
+          "aree": [
+            {
+              "id": 211,
+              "postazioni": [
+                {
+                  "idPostazione": 21101,
+                  "postazioniVicine": [
+                    21102,
+                    21104
+                  ]
+                },
+                {
+                  "idPostazione": 21102,
+                  "postazioniVicine": [
+                    21101,
+                    21103,
+                    21105
+                  ]
+                },
+                {
+                  "idPostazione": 21103,
+                  "postazioniVicine": [
+                    21102
+                  ]
+                },
+                {
+                  "idPostazione": 21104,
+                  "postazioniVicine": [
+                    21101,
+                    21105
+                  ]
+                },
+                {
+                  "idPostazione": 21105,
+                  "postazioniVicine": [
+                    21102,
+                    21104
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 212,
+              "postazioni": [
+                {
+                  "idPostazione": 21201,
+                  "postazioniVicine": [
+                    21202,
+                    21203
+                  ]
+                },
+                {
+                  "idPostazione": 21202,
+                  "postazioniVicine": [
+                    21201,
+                    21204
+                  ]
+                },
+                {
+                  "idPostazione": 21203,
+                  "postazioniVicine": [
+                    21201,
+                    21204
+                  ]
+                },
+                {
+                  "idPostazione": 21204,
+                  "postazioniVicine": [
+                    21202,
+                    21203
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "piano": 2,
+          "aree": [
+            {
+              "id": 221,
+              "postazioni": [
+                {
+                  "idPostazione": 22101,
+                  "postazioniVicine": [
+                    22102,
+                    22103
+                  ]
+                },
+                {
+                  "idPostazione": 22102,
+                  "postazioniVicine": [
+                    22101,
+                    22104
+                  ]
+                },
+                {
+                  "idPostazione": 22103,
+                  "postazioniVicine": [
+                    22101,
+                    22104
+                  ]
+                },
+                {
+                  "idPostazione": 22104,
+                  "postazioniVicine": [
+                    22102,
+                    22103
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 222,
+              "postazioni": [
+                {
+                  "idPostazione": 22201,
+                  "postazioniVicine": [
+                    22202,
+                    22203
+                  ]
+                },
+                {
+                  "idPostazione": 22202,
+                  "postazioniVicine": [
+                    22201,
+                    22204
+                  ]
+                },
+                {
+                  "idPostazione": 22203,
+                  "postazioniVicine": [
+                    22201,
+                    22204
+                  ]
+                },
+                {
+                  "idPostazione": 22204,
+                  "postazioniVicine": [
+                    22202,
+                    22203
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "piano": 3,
+          "aree": [
+            {
+              "id": 231,
+              "postazioni": [
+                {
+                  "idPostazione": 23101,
+                  "postazioniVicine": [
+                    23102,
+                    23103
+                  ]
+                },
+                {
+                  "idPostazione": 23102,
+                  "postazioniVicine": [
+                    23101,
+                    23104
+                  ]
+                },
+                {
+                  "idPostazione": 23103,
+                  "postazioniVicine": [
+                    23101,
+                    23104
+                  ]
+                },
+                {
+                  "idPostazione": 23104,
+                  "postazioniVicine": [
+                    23102,
+                    23103
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 232,
+              "postazioni": [
+                {
+                  "idPostazione": 23201,
+                  "postazioniVicine": [
+                    23202,
+                    23203
+                  ]
+                },
+                {
+                  "idPostazione": 23202,
+                  "postazioniVicine": [
+                    23201,
+                    23204
+                  ]
+                },
+                {
+                  "idPostazione": 23203,
+                  "postazioniVicine": [
+                    23201,
+                    23204
+                  ]
+                },
+                {
+                  "idPostazione": 23204,
+                  "postazioniVicine": [
+                    23202,
+                    23203
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "posizione": {
+        "paese": "Italia",
+        "regione": "Lombardia",
+        "provincia": "MI",
+        "citta": "Gorgonzola",
+        "CAP": 20064,
+        "indirizzo": {
+          "via": "Via Enrico Mattei",
+          "numeroCivico": "1"
+        }
+      },
+      "piani": [
+        {
+          "piano": 1,
+          "aree": [
+            {
+              "id": 311,
+              "postazioni": [
+                {
+                  "idPostazione": 31101,
+                  "postazioniVicine": [
+                    31102,
+                    31104
+                  ]
+                },
+                {
+                  "idPostazione": 31102,
+                  "postazioniVicine": [
+                    31101,
+                    31103,
+                    31105
+                  ]
+                },
+                {
+                  "idPostazione": 31103,
+                  "postazioniVicine": [
+                    31102
+                  ]
+                },
+                {
+                  "idPostazione": 31104,
+                  "postazioniVicine": [
+                    31101,
+                    31105
+                  ]
+                },
+                {
+                  "idPostazione": 31105,
+                  "postazioniVicine": [
+                    31102,
+                    31104
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 312,
+              "postazioni": [
+                {
+                  "idPostazione": 31201,
+                  "postazioniVicine": [
+                    31202,
+                    31203
+                  ]
+                },
+                {
+                  "idPostazione": 31202,
+                  "postazioniVicine": [
+                    31201,
+                    31204
+                  ]
+                },
+                {
+                  "idPostazione": 31203,
+                  "postazioniVicine": [
+                    31201,
+                    31204
+                  ]
+                },
+                {
+                  "idPostazione": 31204,
+                  "postazioniVicine": [
+                    31202,
+                    31203
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "piano": 2,
+          "aree": [
+            {
+              "id": 321,
+              "postazioni": [
+                {
+                  "idPostazione": 32101,
+                  "postazioniVicine": [
+                    32102,
+                    32103
+                  ]
+                },
+                {
+                  "idPostazione": 32102,
+                  "postazioniVicine": [
+                    32101,
+                    32104
+                  ]
+                },
+                {
+                  "idPostazione": 32103,
+                  "postazioniVicine": [
+                    32101,
+                    32104
+                  ]
+                },
+                {
+                  "idPostazione": 32104,
+                  "postazioniVicine": [
+                    32102,
+                    32103
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 322,
+              "postazioni": [
+                {
+                  "idPostazione": 32201,
+                  "postazioniVicine": [
+                    32202,
+                    32203
+                  ]
+                },
+                {
+                  "idPostazione": 32202,
+                  "postazioniVicine": [
+                    32201,
+                    32204
+                  ]
+                },
+                {
+                  "idPostazione": 32203,
+                  "postazioniVicine": [
+                    32201,
+                    32204
+                  ]
+                },
+                {
+                  "idPostazione": 32204,
+                  "postazioniVicine": [
+                    32202,
+                    32203
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "piano": 3,
+          "aree": [
+            {
+              "id": 331,
+              "postazioni": [
+                {
+                  "idPostazione": 33101,
+                  "postazioniVicine": [
+                    33102,
+                    33103
+                  ]
+                },
+                {
+                  "idPostazione": 33102,
+                  "postazioniVicine": [
+                    33101,
+                    33104
+                  ]
+                },
+                {
+                  "idPostazione": 33103,
+                  "postazioniVicine": [
+                    33101,
+                    33104
+                  ]
+                },
+                {
+                  "idPostazione": 33104,
+                  "postazioniVicine": [
+                    33102,
+                    33103
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 332,
+              "postazioni": [
+                {
+                  "idPostazione": 33201,
+                  "postazioniVicine": [
+                    33202,
+                    33203
+                  ]
+                },
+                {
+                  "idPostazione": 33202,
+                  "postazioniVicine": [
+                    33201,
+                    33204
+                  ]
+                },
+                {
+                  "idPostazione": 33203,
+                  "postazioniVicine": [
+                    33201,
+                    33204
+                  ]
+                },
+                {
+                  "idPostazione": 33204,
+                  "postazioniVicine": [
+                    33202,
+                    33203
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
