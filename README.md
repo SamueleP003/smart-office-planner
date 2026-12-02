@@ -237,9 +237,10 @@ I dati di agenda e task sono caricati dai file JSON, ma non vengono convertiti i
 
 | Area | Membri |
 | --- | --- |
+| Team Leader | Andrea Ciullo |
 | Frontend | Samuele Piazzi |
 | Database | Erika Parini, Filippo Granata, Andrea Ciullo |
-| Core AI | Davide Damonti, Isabella |
+| Core AI | Davide Damonti, Isabella Mesa |
 | Backend | Davide Damonti |
 | Business Model, Roadmap & Pitch Deck | Giorgia Zantedeschi, Fabio Brambilla |
 | Tutor evento | Marta Bella |
